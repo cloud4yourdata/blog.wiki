@@ -7,4 +7,8 @@ Na blogu potaram się opisywać moje doświadczenia związane z pracą nad anali
 
 ***
 * [Big Data](https://github.com/cloud4yourdata/blog/wiki/Big-Data)
+  *  Analiza Big Data teoria
+     * Koncepcja przetwarzania oparta o Data Lake
+     * Architektura Lambda
+     * Architektura Kappa
 * [Cloud](https://github.com/cloud4yourdata/blog/wiki/Cloud)
