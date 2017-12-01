@@ -12,3 +12,8 @@ Na blogu potaram się opisywać moje doświadczenia związane z pracą nad anali
      * Architektura Lambda
      * Architektura Kappa
 * [Cloud](https://github.com/cloud4yourdata/blog/wiki/Cloud)
+  * Azure Cloud
+    * Architektura Lambda a Azure
+    * Architektura Kappa a Azure
+
+
