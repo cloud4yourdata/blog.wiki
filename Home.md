@@ -7,3 +7,4 @@ Na blogu potaram się opisywać moje doświadczenia związane z pracą nad anali
 
 ***
 * [Big Data](https://github.com/cloud4yourdata/blog/wiki/Big-Data)
+* [Cloud](https://github.com/cloud4yourdata/blog/wiki/Cloud)
