@@ -1,3 +1,3 @@
 Modele w jakich oferowana jest chmura.
 
-![Modele chmury](/imgs/CloudModels.png)
+![Modele chmury](https://raw.githubusercontent.com/wiki/cloud4yourdata/blog/imgs/CloudModels.png)
