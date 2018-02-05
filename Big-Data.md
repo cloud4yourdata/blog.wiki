@@ -10,7 +10,7 @@ Posłużymy się tutaj porównaniem, które przedstawił Microsoft na jedej z ko
 - **Terabyte**  2 container ships
 - **Petabyte**  Blankets Manhattan
 - **Exabyte**  Blankets west coast states
-- **Zettabyte**  Fillsthe Pacific Ocean
+- **Zettabyte**  Fills the Pacific Ocean
 - **Yottabyte**  As earth-sized rice ball
 
 **Ale w kiedy chcemy mówić o Big Data rozmiar to nie wszystko**
