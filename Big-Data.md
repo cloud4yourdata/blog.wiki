@@ -1,7 +1,15 @@
-###  Dane 
-**40 Zetta byte’ów** danych czy to dużo i czy to już **Big Data**?
+## Why Big Data ?
 
-Posłużymy się tutaj porównaniem, które przedstawił Microsoft na jedej z konferencji.
+------
+
+- Up to 80% of business processes in companies will be based on Big Data by 2020
+- By 2020, the number of devices will grow to 50 billion or more 
+  - Currently 6+ billion devices connected tothe Internet
+- **40 Zetta bytes by 2020**
+- **163 Zetta bytes by 2025**
+
+------
+40 Zetta bytes 
 
 - **Byte**  One grain of rice
 - **Kilobyte**  Cup of rice
@@ -13,4 +21,4 @@ Posłużymy się tutaj porównaniem, które przedstawił Microsoft na jedej z ko
 - **Zettabyte**  Fills the Pacific Ocean
 - **Yottabyte**  As earth-sized rice ball
 
-**Ale w kiedy chcemy mówić o Big Data rozmiar to nie wszystko**
+***
