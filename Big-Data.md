@@ -1,15 +1,9 @@
-## Why Big Data ?
+## Dlaczego Big Data ?
 
-------
+Szacuje się, że do roku **2020** wygenerujmy **40 Zetta byte'ów** danych, a do roku **2025** aż **163 Zetta byte'ów**.
 
-- Up to 80% of business processes in companies will be based on Big Data by 2020
-- By 2020, the number of devices will grow to 50 billion or more 
-  - Currently 6+ billion devices connected tothe Internet
-- **40 Zetta bytes by 2020**
-- **163 Zetta bytes by 2025**
-
-------
-40 Zetta bytes 
+**40 Zetta byte'ów** danych czy to dużo?
+Aby odpowiedzieć na to pytanie skorzystajmy z porównania, jakie przygotował Microsoft 
 
 - **Byte**  One grain of rice
 - **Kilobyte**  Cup of rice
